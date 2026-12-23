@@ -5,13 +5,15 @@
 We answer the question of Akbari, Elahimanesh and Miraftab (arXiv:2512.24864v1, Section 5, p. 12, item 2) by constructing two non-vertex-transitive graphs whose adjacency matrices multiply to the adjacency matrix of the complete graph on 17 vertices. We prove that 17 is the least possible order by showing that both factors are connected and have even degree at least four. The two graphs in our construction have the same Klein four-group of automorphisms.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25555491](https://doi.org/10.5281/zenodo.25555491)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25555490](https://doi.org/10.5281/zenodo.25555490)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [akbari-elahimanesh-miraftab-nontransitive-adjacency-factors](https://mathesis-omega-research.apps.chrono-ai.fun/papers/akbari-elahimanesh-miraftab-nontransitive-adjacency-factors?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Non-transitive factors of least order for the problem of Akbari, Elahimanesh and Miraftab. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/akbari-elahimanesh-miraftab-nontransitive-adjacency-factors?version=3
+Haobo Ma, Wenlin Zhang (2026). Non-transitive factors of least order for the problem of Akbari, Elahimanesh and Miraftab. Mathesis, version 3. https://doi.org/10.5281/zenodo.25555491
 
 ## Statement progress
 
