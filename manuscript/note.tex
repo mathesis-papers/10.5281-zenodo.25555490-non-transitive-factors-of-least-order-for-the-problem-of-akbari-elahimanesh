@@ -1,0 +1,263 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Non-transitive factors of least order for the problem of Akbari, Elahimanesh and Miraftab},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Graph factorizations; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Non-transitive factors of least order for the problem of Akbari, Elahimanesh and Miraftab}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer the question of Akbari, Elahimanesh and Miraftab
+(arXiv:2512.24864v1, Section~5, p.~12, item~2) by constructing two
+non-vertex-transitive graphs whose adjacency matrices multiply to
+the adjacency matrix of the complete graph on 17 vertices.
+We prove that 17 is the least possible order by showing that both
+factors are connected and have even degree at least four.
+The two graphs in our construction have the same Klein four-group
+of automorphisms.
+\end{abstract}
+
+\section{How small can the factors be?}
+
+Akbari, Elahimanesh and Miraftab write in
+\cite[Section~5, p.~12, item~2]{AEM},
+\begin{quote}
+``We ask the following: find two non-transitive graphs $H$ and $K$
+with adjacency matrices $B$ and $C$ respectively such that $BC=J-I$''
+\end{quote}
+We construct such graphs on $17$ vertices and show that no smaller
+pair exists. A graph is vertex-transitive if an automorphism can take
+any vertex to any other.
+
+Let $H$ and $K$ be simple undirected graphs on the same $n$ vertices
+with adjacency matrices $B$ and $C$. Write $J$ for the all-ones matrix
+and $I$ for the identity. In a factorization of the complete graph $K_n$, the ordinary matrix product satisfies
+\begin{equation}\label{eq:product}
+ BC=J-I.
+\end{equation}
+Thus each ordered pair of distinct vertices is joined by exactly one walk
+taking an $H$-edge and then a $K$-edge. No such walk returns to its start.
+
+Maghsoudi, Miraftab and Suda \cite[Theorem~1.2 and Section~3.1]{MMS}
+characterized the possible orders $n>1$ as $n\equiv 1\pmod 4$.
+Their cyclic constructions admit all translations as symmetries.
+In our construction every automorphism fixes one distinguished vertex.
+
+\begin{theorem}\label{thm:main}
+The least positive integer $n$ for which the adjacency matrix of the
+complete graph on $n$ vertices is the integer matrix product of the
+adjacency matrices of two non-vertex-transitive simple graphs on those
+vertices is $17$. At this order both factors must be $4$-regular.
+There is such a pair with a common fixed vertex and with both automorphism
+groups equal to the same Klein four-group.
+\end{theorem}
+
+\begin{proof}[Proof of the lower bound]
+Regularity here is a special case of Akbari et al.\
+\cite[Theorem~9, p.~6]{spectral}. Boros, Gurvich and Hougardy
+\cite[Section~2.3, equation~(M)]{BGH} credit Chv\'atal, Graham,
+Perold and Whitesides \cite{CGPW} with the matrix approach to
+partitionability using $XY=J-I$ for binary matrices. Here symmetry
+and zero diagonals let us interpret the product in terms of matchings.
+
+The one-vertex graph is transitive. For $n>1$, the matrix $J-I$ is
+invertible, with inverse $J/(n-1)-I$. Thus $B$ and $C$ are invertible.
+Transposition gives $CB=BC$, so each factor commutes with $J$.
+Comparing row and column sums in $BJ=JB$ shows that $H$ is regular,
+and likewise for $K$. Their degrees $r,s$ satisfy $rs=n-1$ by row sums.
+
+Fix a vertex $v$. Every vertex of its $H$-neighborhood has exactly
+one $K$-neighbor in that neighborhood, by row $v$ of \eqref{eq:product}.
+These edges form a perfect matching. Thus $r$ is even, and reversing
+the factors shows that $s$ is even too.
+
+The identity $C=B^{-1}(J-I)$ gives two further restrictions.
+First, the two graphs have the same automorphisms, since conjugating by
+a permutation preserves $J-I$ and either factor determines the other.
+Second, $H$ is connected. Indeed,
+\[
+ B^{-1}=C\bigl(J/(n-1)-I\bigr)=J/r-C.
+\]
+Every entry is nonzero since $r\ge 2$. A disconnected graph would
+give a block diagonal matrix and inverse after relabeling.
+The same argument applies to $K$. A connected $2$-regular graph is
+a cycle, hence vertex-transitive. Consequently $r,s\ge4$, giving
+$n\ge17$ with $r=s=4$ at equality.
+\end{proof}
+
+\section{Four sets and a fixed vertex}
+
+Let $F=\{0,a,b,c\}$ be the additive group of the two-dimensional
+vector space over the field of two elements, with $c=a+b$.
+Use a vertex $\infty$ and four sets $X,Y,Z,W$ of vertices indexed
+by $F$. For $t\in F$, let $P_t$ have entry $1$ at $(u,v)$ when
+$v=u+t$ and $0$ elsewhere. Write $E=P_0$, $A=P_a$, $D=P_b$,
+$L=P_c$ and $S=E+A+D+L$, the all-ones block.
+
+In the order $X,Y,Z,W$, take the following principal blocks of $B$ and $C$.
+\[
+ B_0=\begin{pmatrix}
+ 0&E&E+A&E\\ E&A+D&0&A\\ E+A&0&0&A\\ E&A&A&A
+ \end{pmatrix},
+ \qquad
+ C_0=\begin{pmatrix}
+ A+D&A&D&0\\ A&0&A&D+L\\ D&A&D&E\\0&D+L&E&0
+ \end{pmatrix}.
+\]
+Join $\infty$ to all of $Z$ in $H$ and to all of $W$ in $K$, with
+no further edges. The blocks are symmetric, distinct shifts have
+disjoint supports, and no diagonal block uses $E$. Both graphs are
+therefore simple and each vertex has degree four.
+
+\paragraph{The product.}
+Since $P_tP_u=P_{t+u}$, multiplication gives
+\[
+ B_0C_0=
+ \begin{pmatrix}
+ S-E&S&S&S\\
+ S&S-E&S&S\\
+ S&S&S-E&0\\
+ S&S&S&S-E
+ \end{pmatrix}.
+\]
+For example, the $XY$ block is $(E+A)A+D+L=S$, and the
+$ZZ$ block is $(E+A)D+A=D+L+A$. The missing $ZW$ block
+comes entirely from walks through $\infty$, one for every pair.
+From $\infty$ the first step reaches $Z$, and each block in row $Z$
+of $C_0$ is a permutation matrix. Similarly each block in column $W$
+of $B_0$ is a permutation matrix, giving one walk to $\infty$ from each
+finite vertex. The two neighborhoods of $\infty$ are disjoint.
+This proves \eqref{eq:product}.
+
+\paragraph{The common symmetries.}
+Simultaneous translations of the four index sets fix $\infty$ and
+preserve both graphs. To see that these are all the symmetries, work
+in $H$. Its triangles are exactly
+\[
+ \{X_t,Z_{t+a},W_t\}\qquad(t\in F).
+\]
+Indeed, $Z$ is independent, excluding $\infty$. Among the neighbors
+$X_0,Y_a,Y_b,W_a$ of $Y_0$ there are no edges. Among the neighbors
+$Y_0,Z_0,Z_a,W_0$ of $X_0$ the only edge is $Z_aW_0$.
+Translations give the same conclusions at all indices.
+Within $Z\cup W$ the edges between the sets form a matching and
+the edges inside $W$ form a matching, so no triangle remains.
+
+Thus the vertices on no triangle induce a four-cycle on $Y$ and
+an isolated $\infty$. Every automorphism fixes $\infty$, preserves
+$Y$ and preserves $Z$ as the neighborhood of $\infty$.
+It distinguishes $X$ from $W$ by their respective two and one neighbors
+in $Z$. Suppose it acts on $X$ by an index permutation $f$.
+The $XY$ and $XW$ matchings force the same $f$ on $Y$ and $W$.
+The $YW$ matching gives $f(t+a)=f(t)+a$.
+Inside $Y$ the two neighbors of $Y_t$ have indices $t+a,t+b$,
+forcing $f(t+b)=f(t)+b$ as well. Hence $f(t)=f(0)+t$.
+The $ZW$ matching now forces that translation on $Z$ too.
+This proves the automorphism assertion and completes Theorem~\ref{thm:main}.
+
+\section{What the degrees determine}
+Maghsoudi, Miraftab and Suda give transitive factors of degrees $(4,4)$
+at order $17$ \cite[Theorem~3.19, p.~11]{MMS}.
+Their Conjecture~3.20 \cite[p.~12]{MMS} prescribes arbitrary even degrees.
+Akbari, Elahimanesh and Miraftab report its resolution in the abstract
+of the journal version of \cite{AEM}. We give a direct calculation
+for comparison.
+
+\begin{proposition}\label{cyclic}
+For positive integers $r,s$, a complete graph admits a factorization
+with regular degrees $r,s$ exactly when its order is $rs+1$ and both
+degrees are even. In that case both factors can be vertex-transitive.
+\end{proposition}
+\begin{proof}
+Necessity follows from the row sums and matchings in Section~1.
+For positive even $r,s$, work modulo
+$N=rs+1$ and use the two sets of steps
+\[
+ \{2i-r+1:0\le i<r\},\qquad
+ \{r(2j-s+1):0\le j<s\},
+\]
+where $i,j$ are integers. Join each residue to its translates by the
+indicated steps in each graph. Each set is closed under negation and
+excludes zero, since the steps are nonzero with absolute value below $N$.
+The sums are $2(i+rj+1)$ modulo $N$. They run through every nonzero
+residue once, since $N$ is odd and $i+rj+1$ runs from $1$ to $rs$.
+This also excludes repeated steps in either list. Thus the product is
+$J-I$ and all translations act on both factors.
+\end{proof}
+
+\begin{corollary}
+The graph $K_{17}$ has at least two factorizations of degrees $(4,4)$.
+In one both factors are vertex-transitive. In the other neither is.
+\end{corollary}
+\begin{proof}
+Apply Proposition~\ref{cyclic} and Theorem~\ref{thm:main}.
+\end{proof}
+
+\section{Verification}
+The \href{https://github.com/the-omega-institute/trureturing/blob/51d5f84528467498cce1f838f345e271dce81ee9/D5/S3/Combinatorics/Graph/AdjacencyProduct/NontransitiveFactors.lean}{Lean proof for the two graphs}
+establishes \texttt{NontransitiveFactors.result}, which gives existence on $17$ vertices with integer matrix product $J-I$
+and failure of vertex-transitivity in both graphs. In the index order
+$0,a,b,c$, its labels for $X,Y,Z,W$ are respectively
+$(0,5,7,15)$, $(1,8,16,14)$, $(2,4,6,9)$, $(3,13,12,11)$,
+with $\infty=10$.
+The lower bound, the full automorphism groups and the degree
+criterion have written proofs above. The accompanying \texttt{check.py}
+checks the two labeled graphs, their product, closed walk counts and both
+automorphism groups.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{AEM}
+S.~Akbari, M.~P. Elahimanesh and B.~Miraftab,
+\emph{On prime matrix product factorizations},
+\href{https://arxiv.org/abs/2512.24864v1}{arXiv:2512.24864v1} (2025).
+\emph{Discrete Mathematics} \textbf{350} (2027), 115560.
+\href{https://doi.org/10.1016/j.disc.2026.115560}{doi:10.1016/j.disc.2026.115560}.
+
+\bibitem{MMS}
+F.~Maghsoudi, B.~Miraftab and S.~Suda,
+\emph{On matrix product factorization of graphs},
+\href{https://arxiv.org/abs/2312.08615v1}{arXiv:2312.08615v1} (2023).
+\emph{Journal of Algebraic Combinatorics} \textbf{61} (2025), 12.
+\href{https://doi.org/10.1007/s10801-024-01377-0}{doi:10.1007/s10801-024-01377-0}.
+
+\bibitem{spectral}
+S.~Akbari, Y.-Z. Fan, F.-T. Hu, B.~Miraftab and Y.~Wang,
+\emph{Spectral Methods for Matrix Product Factorization},
+\href{https://arxiv.org/abs/2407.04150v1}{arXiv:2407.04150v1} (2024).
+
+\bibitem{BGH}
+E.~Boros, V.~Gurvich and S.~Hougardy,
+\emph{Recursive generation of partitionable graphs},
+\emph{Journal of Graph Theory} \textbf{41} (2002), 259--285.
+\href{https://doi.org/10.1002/jgt.10067}{doi:10.1002/jgt.10067}.
+
+\bibitem{CGPW}
+V.~Chv\'atal, R.~L. Graham, A.~F. Perold and S.~H. Whitesides,
+\emph{Combinatorial designs related to the strong perfect graph conjecture},
+\emph{Discrete Mathematics} \textbf{26} (1979), 83--92.
+\href{https://doi.org/10.1016/0012-365X(79)90114-6}{doi:10.1016/0012-365X(79)90114-6}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

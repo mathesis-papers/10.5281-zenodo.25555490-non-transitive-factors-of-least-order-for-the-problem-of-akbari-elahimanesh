@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:akbari-elahimanesh-miraftab-nontransitive-adjacency-factors:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "51d5f84528467498cce1f838f345e271dce81ee9",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/51d5f84528467498cce1f838f345e271dce81ee9/D5/S3/Combinatorics/Graph/AdjacencyProduct/NontransitiveFactors.lean"
+      },
+      "lineage": "collected:akbari-elahimanesh-miraftab-nontransitive-adjacency-factors:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "akbari-elahimanesh-miraftab-nontransitive-adjacency-factors",
+      "scope": "in_scope",
+      "statement": "The least positive integer $n$ for which the adjacency matrix of the\ncomplete graph on $n$ vertices is the integer matrix product of the\nadjacency matrices of two non-vertex-transitive simple graphs on those\nvertices is $17$. At this order both factors must be $4$-regular.\nThere is such a pair with a common fixed vertex and with both automorphism\ngroups equal to the same Klein four-group.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Non-transitive factors of least order for the problem of Akbari, Elahimanesh and Miraftab",
+      "toolchain": null,
+      "version": 3,
+      "work": "akbari-elahimanesh-miraftab-nontransitive-adjacency-factors"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:akbari-elahimanesh-miraftab-nontransitive-adjacency-factors:3:s2",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "51d5f84528467498cce1f838f345e271dce81ee9",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/51d5f84528467498cce1f838f345e271dce81ee9/D5/S3/Combinatorics/Graph/AdjacencyProduct/NontransitiveFactors.lean"
+      },
+      "lineage": "collected:akbari-elahimanesh-miraftab-nontransitive-adjacency-factors:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "akbari-elahimanesh-miraftab-nontransitive-adjacency-factors",
+      "scope": "in_scope",
+      "statement": "For positive integers $r,s$, a complete graph admits a factorization\nwith regular degrees $r,s$ exactly when its order is $rs+1$ and both\ndegrees are even. In that case both factors can be vertex-transitive.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Non-transitive factors of least order for the problem of Akbari, Elahimanesh and Miraftab",
+      "toolchain": null,
+      "version": 3,
+      "work": "akbari-elahimanesh-miraftab-nontransitive-adjacency-factors"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:akbari-elahimanesh-miraftab-nontransitive-adjacency-factors:3:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "51d5f84528467498cce1f838f345e271dce81ee9",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/51d5f84528467498cce1f838f345e271dce81ee9/D5/S3/Combinatorics/Graph/AdjacencyProduct/NontransitiveFactors.lean"
+      },
+      "lineage": "collected:akbari-elahimanesh-miraftab-nontransitive-adjacency-factors:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "akbari-elahimanesh-miraftab-nontransitive-adjacency-factors",
+      "scope": "in_scope",
+      "statement": "The graph $K_{17}$ has at least two factorizations of degrees $(4,4)$.\nIn one both factors are vertex-transitive. In the other neither is.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Non-transitive factors of least order for the problem of Akbari, Elahimanesh and Miraftab",
+      "toolchain": null,
+      "version": 3,
+      "work": "akbari-elahimanesh-miraftab-nontransitive-adjacency-factors"
+    }
+  ]
+}
